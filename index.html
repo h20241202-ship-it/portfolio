@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김민규 · 포트폴리오</title>
+<meta name="description" content="데이터 분석·시각화와 생성형 AI로 웹과 게임을 만드는 개인 포트폴리오">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231B1D21'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23F2F0EB'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#F6F5F2;--paper:#FFFFFF;--ink:#1B1D21;--ink2:#555A62;--ink3:#8A8F97;--line:#E4E2DD;--acc:#2F5BEA;--acc-soft:#E9EEFD;--r:16px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141518;--paper:#1C1E22;--ink:#EDEDEA;--ink2:#AEB2B9;--ink3:#7D828A;--line:#2C2F35;--acc:#7C9BFF;--acc-soft:#1F2740}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,'Noto Sans KR',system-ui,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-weight:800;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{padding:6px 11px;border-radius:8px;text-decoration:none;color:var(--ink2);font-size:14px;font-weight:600;white-space:nowrap}
+nav a:hover{background:var(--paper);color:var(--ink)}
+.hero{padding:104px 0 84px}
+.who{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 22px}
+.who b{font-size:20px;letter-spacing:-.02em}
+.who span{color:var(--ink2);font-size:15px}
+.kicker{color:var(--acc);font-weight:700;font-size:14px;margin:0 0 14px}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.15;letter-spacing:-.04em;margin:0 0 24px;font-weight:800}
+.lead{font-size:clamp(16px,2vw,19px);color:var(--ink2);max-width:680px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.chip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 13px;font-size:13.5px;color:var(--ink2);font-weight:600}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:10px}
+.sec-no{font-size:14px;font-weight:800;color:var(--acc)}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.03em;margin:0;line-height:1.25}
+.sub{color:var(--ink2);margin:6px 0 36px;max-width:740px}
+h3{margin:0 0 8px;font-size:19px;letter-spacing:-.02em;line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card p{margin:0;color:var(--ink2);font-size:15px}
+.card ul{margin:6px 0 0;padding-left:18px;color:var(--ink2);font-size:15px}
+.card li{margin:3px 0}
+.card li b,.card p b{color:var(--ink)}
+.label{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--acc-soft);color:var(--acc);margin-bottom:10px}
+.label.warn{background:#FFF1DC;color:#9A5B00}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .label.warn{background:#3A2C14;color:#F0B860}}
+/* 수업 박스 */
+.course{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:32px}
+.course-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:24px}
+.course-top p{margin:4px 0 0;color:var(--ink2);font-size:15px;max-width:620px}
+.meta{font-size:13px;color:var(--ink3);white-space:nowrap}
+.proj{border-top:1px solid var(--line);padding-top:28px;margin-top:28px}
+.proj:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:start}
+.shot{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#111}
+.shot figcaption{font-size:13px;color:var(--ink3);padding:9px 12px;background:var(--paper)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.stat{background:var(--bg);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:24px;letter-spacing:-.03em;line-height:1.2}
+.stat span{font-size:13px;color:var(--ink2)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.flow div{background:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--ink2)}
+.flow b{display:block;color:var(--acc);font-size:12.5px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none;border:1px solid var(--line);background:var(--paper)}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover{opacity:.85}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tools span{font-size:12.5px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.note{font-size:13.5px;color:var(--ink3);margin-top:12px}
+.learn{counter-reset:n}
+.learn .card{position:relative;padding-left:64px}
+.learn .card::before{counter-increment:n;content:counter(n,decimal-leading-zero);position:absolute;left:22px;top:24px;font-weight:800;color:var(--acc);font-size:15px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.skills h3{font-size:15px;color:var(--ink3);font-weight:700;margin-bottom:10px}
+.skills ul{list-style:none;margin:0;padding:0}
+.skills li{padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.next{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.next span{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14.5px;font-weight:600}
+footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--ink3);font-size:14px}
+@media (max-width:820px){
+ .grid,.g3,.split{grid-template-columns:minmax(0,1fr)}
+ .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stats{grid-template-columns:minmax(0,1fr)}
+ .course{padding:22px 18px}
+ .hero{padding:68px 0 56px} section{padding:60px 0}
+ .logo{display:none} nav{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">김민규</a>
+<nav aria-label="목차"><a href="#about">소개</a><a href="#course">수업 프로젝트</a><a href="#now">지금 하는 일</a><a href="#learn">배운 것</a><a href="#skills">도구</a><a href="#contact">연락처</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero" id="about"><div class="wrap">
+<p class="who"><b>김민규</b><span>한림대학교 영어영문학과 · 20241202</span></p>
+<p class="kicker">데이터 · 시각화 · 생성형 AI</p>
+<h1>질문에서 시작해<br>데이터로 확인하고,<br>화면으로 보여 줍니다</h1>
+<p class="lead">문제를 찾고, 데이터를 모아 분석하고, 사람들이 바로 이해할 수 있는 웹과 인터랙션으로 만드는 일을 합니다. 생성형 AI를 도구로 삼아 기획부터 개발·배포·검증까지 직접 해 보고 있습니다.</p>
+<div class="chips"><span class="chip">웹 개발 · 배포</span><span class="chip">데이터 시각화 · 3D 지도</span><span class="chip">공공데이터 API</span><span class="chip">AI 활용 분석</span><span class="chip">Unity 게임 프로토타입</span></div>
+</div></div>
+
+<!-- ===== 수업 프로젝트 ===== -->
+<section id="course"><div class="wrap">
+<div class="sec-head"><span class="sec-no">01</span><h2>수업 프로젝트</h2></div>
+<p class="sub">수업에서 문제를 고르고 데이터로 근거를 세운 뒤, 결과물을 실제로 배포까지 했습니다.</p>
+
+<div class="course">
+ <div class="course-top">
+  <div><span class="label">수업</span><h3 style="font-size:22px;margin:0">생성형 AI와 지역문화데이터</h3>
+  <p>지역 문제를 직접 찾고, 데이터로 확인하고, 분석·시각화한 결과를 하나의 이야기로 엮어 웹과 앱으로 만드는 수업입니다. 저는 이 과정을 강원 원도심 공실 문제로 처음부터 끝까지 경험했습니다.</p></div>
+  <span class="meta">2026 · 팀 프로젝트 · 웹 개발 담당</span>
+ </div>
+
+ <div class="proj">
+  <h3>강원이어라 — 빈 상가와 청년을 잇는 서비스</h3>
+  <p style="color:var(--ink2);margin:0">처음 질문은 "춘천 명동은 왜 비어 갈까?"였습니다. 데이터를 들여다볼수록 질문은 "빈 상가와 공간이 필요한 청년을 <b>짧게라도</b> 이을 수는 없을까?"로 바뀌었고, 그 답이 강원 원도심의 빈 상가를 하루~4주 단위로 빌려주는 서비스 강원이어라입니다. 팀은 앱을 만들고, 저는 <b>서비스와 근거 데이터를 보여 주는 웹사이트</b>를 맡았습니다.</p>
+  <div class="stats">
+   <div class="stat"><b>27.0%</b><span>춘천 명동 중대형 상가 공실률 (2026년 2분기, 한국부동산원 인용)</span></div>
+   <div class="stat"><b>11,916명</b><span>강원에서 수도권으로 빠져나간 20대 (2023~2025, 강원연구원 인용)</span></div>
+   <div class="stat"><b>1,594곳</b><span>명동 반경 500m 영업 중인 상가 (소상공인 상가정보 API, 2026.9)</span></div>
+  </div>
+  <div class="flow">
+   <div><b>문제 발굴</b>공실은 늘고, 청년은 공간이 없어 떠남</div>
+   <div><b>데이터 분석</b>공실률·상가·유동인구·실제 시세로 사실 확인</div>
+   <div><b>시각화 → 이야기</b>3D 지도와 "왜 강원이어라인가" 페이지</div>
+   <div><b>AI로 만들고 검증</b>웹·앱 제작, 가상 고객 435명 평가</div>
+  </div>
+  <div class="card" style="background:var(--bg)">
+   <span class="label">내가 한 일</span>
+   <ul>
+    <li>팀원들의 소개 페이지와 데이터 지도를 <b>한 파일 웹사이트로 합치는 빌드 스크립트</b> 작성</li>
+    <li>GitHub + Vercel <b>자동 배포</b> 연결, 포스터 QR이 가리키는 공개 사이트 운영</li>
+    <li>모든 숫자 아래 <b>출처와 검증 상태</b> 표시, 사용한 데이터 53개를 내려받는 자료실</li>
+    <li>휴대폰 전용 지도 화면, 오류·성능 점검</li>
+   </ul>
+  </div>
+  <div class="btns"><a class="btn pri" href="https://gangwonieora-web.vercel.app" target="_blank" rel="noopener">웹사이트 보기 ↗</a><a class="btn" href="https://gangwonieora-web.vercel.app/#/files" target="_blank" rel="noopener">자료실 ↗</a><a class="btn" href="https://gangwonieora-app.vercel.app" target="_blank" rel="noopener">팀 앱 ↗</a></div>
+ </div>
+
+ <div class="proj">
+  <div class="split">
+   <figure class="shot"><img src="img/datamap.jpg" alt="어두운 3D 지도 위에 분기별 공실률 막대와 빛나는 건물, 양옆 정보 패널" loading="lazy"><figcaption>춘천 명동 · 분기별 공실률 막대와 빌릴 수 있는 공간</figcaption></figure>
+   <div>
+    <h3>3D 데이터 지도</h3>
+    <p style="color:var(--ink2);margin:0 0 10px;font-size:15px">숫자를 표로만 두면 "그래서 어디가?"라는 질문에 답하지 못해서, 춘천 명동·원주 중앙동을 실제 건물 모양 그대로 3D로 세우고 데이터를 켜면 그 자리에 막대와 빛이 솟아오르게 만들었습니다.</p>
+    <ul style="margin:0;padding-left:18px;color:var(--ink2);font-size:15px">
+     <li><b style="color:var(--ink)">공실률 추이</b> 18.5% → 27.0%</li>
+     <li><b style="color:var(--ink)">상가 분포</b> 공공데이터포털 API로 직접 받음</li>
+     <li><b style="color:var(--ink)">3D 건물</b> 국토부 GIS 1,895동 + 건축물대장 1,219곳</li>
+     <li><b style="color:var(--ink)">유동인구</b> 하루 87,804명, 시간대별로 흐르는 선</li>
+     <li><b style="color:var(--ink)">빌릴 수 있는 공간</b> 실제 월세 32건을 하루 가격으로 환산한 예시</li>
+    </ul>
+    <div class="tools"><span>MapLibre GL</span><span>JavaScript</span><span>공공데이터 API</span><span>GIS 좌표 변환</span></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="proj">
+  <div class="split">
+   <figure class="shot"><img src="img/eval.jpg" alt="청년 창업자와 건물주의 이용 의향, 추천 의향, 대여료 카드와 점수 분포 막대" loading="lazy"><figcaption>웹사이트 '고객 평가' 페이지</figcaption></figure>
+   <div>
+    <h3>AI 가상 고객 435명 평가</h3>
+    <p style="color:var(--ink2);margin:0 0 10px;font-size:15px">실제 설문 전에 방향을 확인하려고, NVIDIA 합성 페르소나에서 청년 창업자 300명과 건물주 135명을 골라 AI가 앱·웹을 써 본 사람처럼 평가하게 했습니다.</p>
+    <ul style="margin:0;padding-left:18px;color:var(--ink2);font-size:15px">
+     <li>평가 기준 14개를 만들고 AI 평가자 15명이 나눠 평가</li>
+     <li>데이터 지도·홍보 기능은 좋고, 계약 기능·숫자 출처가 약점</li>
+     <li>"매물이 적다"는 불만을 보고 실제 시세를 지도에 넣는 등 개선에 씀</li>
+     <li>인사이트: 실제 시세는 하루 약 6만 원, 청년이 낼 수 있는 값은 3.5만 원 — 이 차이를 어떻게 메울지가 다음 질문</li>
+    </ul>
+    <p class="note">실제 사람이 아닌 AI 시뮬레이션이라 방향 확인용으로만 썼습니다.</p>
+   </div>
+  </div>
+ </div>
+</div>
+</div></section>
+
+<!-- ===== 지금 하는 일 ===== -->
+<section id="now"><div class="wrap">
+<div class="sec-head"><span class="sec-no">02</span><h2>지금 하고 있는 일</h2></div>
+<p class="sub">수업 밖에서, 같은 방식(AI와 같이 기획하고, 만들고, 직접 확인하기)으로 해 보고 있는 개인 작업입니다.</p>
+
+<div class="card">
+ <span class="label warn">프로토타입 · 아주 초기 단계</span>
+ <h3 style="font-size:22px">1인 게임 개발 — 가제 NH</h3>
+ <p>1990년대 말 가상 도시를 배경으로 한 느와르 분위기의 잠입 게임입니다. 사건 뒤 흔적을 치우고 차로 옮기는 과정을 물리 규칙으로 풀어내는 것이 핵심 아이디어입니다. 지금은 회색 박스로 핵심 동작이 재미있는지 시험하는 <b>프로토타입 단계</b>이고, 그래픽 스타일과 많은 것이 아직 정해지지 않았습니다.</p>
+ <div class="grid" style="margin-top:20px">
+  <figure class="shot"><img src="img/nh_neon.jpg" alt="비 내리는 밤 골목, 네온과 가로등 빛이 젖은 바닥에 반사됨" loading="lazy"><figcaption>분위기 시험 장면 · 비 오는 밤과 젖은 바닥 반사</figcaption></figure>
+  <figure class="shot"><img src="img/nh_street.jpg" alt="가로등 아래 서 있는 인물과 세워 둔 차, 위에서 내려다본 3/4 시점의 밤거리" loading="lazy"><figcaption>위에서 내려다보는 3/4 시점 · 시험용 장면</figcaption></figure>
+ </div>
+ <div class="grid g3" style="margin-top:16px">
+  <div><h3 style="font-size:16px">게임플레이</h3><p>들기·끌기, 트렁크 싣기, 직접 운전, 검문소·목격자 같은 핵심 시스템을 하나씩 시험 중입니다.</p></div>
+  <div><h3 style="font-size:16px">3D 에셋</h3><p>Tripo로 AI 3D 모델 초안을 만들고 Blender에서 다듬어 Unity로 가져오는 흐름을 시험하고 있습니다. 동작은 Mixamo와 직접 찍은 모션캡처를 씁니다.</p></div>
+  <div><h3 style="font-size:16px">AI와 협업</h3><p>Claude Code를 Unity 에디터에 연결해 컴파일·플레이·화면 캡처로 확인하고, 기획서와 실수 기록을 함께 쌓아 갑니다.</p></div>
+ </div>
+ <div class="tools"><span>Unity 6 (URP)</span><span>C#</span><span>Blender</span><span>Tripo</span><span>Mixamo</span><span>모션캡처</span><span>Claude Code</span></div>
+</div>
+</div></section>
+
+<!-- ===== 배운 것 ===== -->
+<section id="learn"><div class="wrap">
+<div class="sec-head"><span class="sec-no">03</span><h2>배운 것과 성장</h2></div>
+<p class="sub">상이나 점수보다, 무엇을 배웠고 어떻게 달라졌는지를 남깁니다. 한 학기 동안 데이터 분석이 결론을 꾸미는 일이 아니라 질문을 고쳐 가는 일이라는 걸 배웠습니다.</p>
+<div class="grid learn">
+ <div class="card"><h3>좋은 질문이 분석을 정한다</h3><p>"공실이 많다"에서 멈추지 않고 "왜 청년은 빈 상가를 못 쓰는가"로 질문을 바꾸자, 모을 데이터와 만들 화면이 정해졌습니다.</p></div>
+ <div class="card"><h3>디자인 + 데이터 + 콘텐츠</h3><p>숫자만으로는 설득이 안 됐습니다. 지도·막대·문장을 함께 써서 분석을 하나의 이야기로 보여 주는 법을 익혔습니다.</p></div>
+ <div class="card"><h3>AI가 만든 것도 직접 확인한다</h3><p>AI로 빠르게 만들되, 화면을 직접 열어 보고 숫자마다 출처와 검증 상태를 붙였습니다. "됐다"의 기준을 사람이 정합니다.</p></div>
+ <div class="card"><h3>만들고, 평가받고, 고친다</h3><p>배포한 뒤 가상 고객 평가와 오류 점검으로 약점을 찾고 다시 고쳤습니다. 결과물은 한 번에 끝나지 않는다는 걸 배웠습니다.</p></div>
+</div>
+</div></section>
+
+<!-- ===== 도구 ===== -->
+<section id="skills"><div class="wrap">
+<div class="sec-head"><span class="sec-no">04</span><h2>쓰는 도구</h2></div>
+<p class="sub">직접 써서 결과물을 낸 도구만 적었습니다.</p>
+<div class="skills">
+ <div><h3>웹</h3><ul><li>HTML · CSS · JavaScript</li><li>Node.js (빌드 스크립트)</li><li>GitHub · Vercel 배포</li></ul></div>
+ <div><h3>데이터</h3><ul><li>Python · pandas</li><li>공공데이터포털 API</li><li>GIS 데이터 · MapLibre GL</li></ul></div>
+ <div><h3>AI</h3><ul><li>Claude Code</li><li>합성 페르소나 평가</li><li>Tripo (3D 생성)</li></ul></div>
+ <div><h3>게임 · 3D</h3><ul><li>Unity 6 · C#</li><li>Blender</li><li>Mixamo · 모션캡처</li></ul></div>
+</div>
+<h3 style="margin:44px 0 10px;font-size:17px">앞으로</h3>
+<div class="next"><span>전공·교양 수업으로 데이터 분석 넓히기</span><span>스터디·동아리에서 함께 분석하기</span><span>NH 프로토타입을 플레이 가능한 데모로</span><span>포트폴리오 계속 업데이트</span></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="sec-head"><span class="sec-no">05</span><h2>연락처</h2></div>
+<p class="sub">김민규 · 한림대학교 영어영문학과</p>
+<div class="contact"><a class="btn pri" href="mailto:h20241202@glab.hallym.ac.kr">h20241202@glab.hallym.ac.kr</a><a class="btn" href="https://github.com/h20241202-ship-it" target="_blank" rel="noopener">GitHub · h20241202-ship-it ↗</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 김민규 ·강원이어라는 팀 프로젝트이며, 이 페이지에는 제가 맡은 부분을 중심으로 정리했습니다.</div></footer>
+</body>
+</html>
