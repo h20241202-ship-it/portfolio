@@ -5,3 +5,5 @@
 - 사이트: https://ai-local-data-portfolio.vercel.app
 - 구성: 수업 프로젝트(생성형 AI와 지역문화데이터 · 강원이어라), 지금 하고 있는 일(Unity 게임 프로토타입), 배운 것, 쓰는 도구, 연락처
 - 만든 방식: 빌드 없는 HTML/CSS 한 파일 + `img/` 이미지, Vercel 배포
+
+- 배포: 이 저장소의 main에 푸시하면 Vercel이 자동으로 다시 배포합니다.
